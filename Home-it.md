@@ -1,0 +1,30 @@
+<!-- Generated from docs/wiki in the azeroth-threatwarden repository by tools/sync_wiki.py. Do not edit this page here: changes are overwritten. Edit docs/wiki and open a pull request. -->
+
+# Azeroth Threatwarden
+
+*English: [[Home|Home]]*
+
+![Azeroth Threatwarden logo](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/logo-source.webp)
+
+**Conosci la tua threat. Capisci i tuoi errori. Non perdere l'aggro.** Azeroth Threatwarden è un addon di monitoraggio
+della threat, di coaching e di analisi dei combattimenti per World of Warcraft: Forever.
+
+> **Stato: fase di progetto, ancora nulla da installare.** Il primo passo verifica nel client vero quali dati di threat
+> il gioco dà a un addon. La prima versione, `v0.1.0`, arriva dopo la milestone M1; l'MVP (monitor della threat,
+> avvisi, Coach, registrazione e report di combattimento) è la `v0.4.0`. Questo manuale cresce a ogni versione.
+
+## Cosa farà
+
+- **Threat Monitor**: la threat di ogni membro del gruppo sul tuo target, il tank, quanto manca a ciascuno per prendere
+  l'aggro, e uno stato: *Safe*, *Warning*, *Danger* o *Unknown*.
+- **Avvisi e Coach**: un avviso prima di superare il tank, e brevi consigli con il loro motivo.
+- **Combat Report, Timeline e Replay**: ogni combattimento registrato mentre accade, da rivedere dopo.
+- **Dati onesti**: l'addon dice sempre se un numero è letto dal gioco, calcolato, stimato o previsto, e mostra
+  *Unknown* invece di indovinare.
+
+## Da dove cominciare
+
+| Voglio… | Leggi |
+|---|---|
+| Sapere cosa conserva l'addon e dove | [[Privacy e dati|Privacy-and-Data-it]] |
+| Segnalare un problema o proporre un'idea | [[Segnalare bug e dare feedback|Reporting-Bugs-and-Feedback-it]] |
