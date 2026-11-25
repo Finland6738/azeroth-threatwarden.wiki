@@ -4,8 +4,8 @@
 
 *Italiano: [[Installazione|Installation-it]]*
 
-> **`v0.1.0` is the first test version: foundations only, no threat yet.** It has not been checked in the real client
-> yet.
+> **`v0.2.0` is the second test version: it brings the [[Threat Monitor|Threat-Monitor]].** It has not been checked
+> in the real client yet.
 
 ## From a release
 
@@ -36,8 +36,8 @@ if needed ([[Privacy and Data|Privacy-and-Data]]). To remove the addon, delete t
 
 English by default, Italian in an Italian client (`itIT`). You can choose the language in [[Settings|Settings]].
 
-![The window of v0.1.0 in English, theme Nebula](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/window-nebula.webp)
+![The threat monitor in English, theme Nebula, invented fight](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/monitor-values-nebula.webp)
 
-![The window of v0.1.0 in Italian, theme Warden](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/window-warden-it.webp)
+![The threat monitor in Italian, theme Warden, invented fight](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/monitor-values-warden-it.webp)
 
 *Design previews, not screenshots: drawn from the addon's own layout and texts, because the addon has not been run in the game yet ([all previews](https://github.com/Finland6738/azeroth-threatwarden/blob/main/docs/specs/mockups/previews/README.md)).*

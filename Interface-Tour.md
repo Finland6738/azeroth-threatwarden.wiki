@@ -4,21 +4,21 @@
 
 *Italiano: [[Giro dell'interfaccia|Interface-Tour-it]]*
 
-What the addon shows today. The threat monitor itself arrives in `v0.2.0`.
+What the addon shows today.
 
 ## The window
 
 Open it with `/atw`, the minimap button or the Addon Compartment. The **title bar** has the logo, the state of the
-threat monitor (*Off* in this version), the lock and the close button. Move the window by its title bar and resize it
+[[threat monitor|Threat-Monitor]] (*Idle*, *Live*, *State only*, *Unavailable* or *Demo*), the lock and the close button. Move the window by its title bar and resize it
 from the dashed corner; the [[Commands|Commands]] page lists the commands.
 
 The **Monitor** tab is small, to sit over the game:
 
-![The Monitor tab, theme Nebula](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/window-nebula.webp)
+![The Monitor tab with an invented fight, theme Nebula](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/monitor-values-nebula.webp)
 
-![The Monitor tab, theme Aurora](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/window-aurora.webp)
+![The Monitor tab with an invented fight, theme Aurora](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/monitor-values-aurora.webp)
 
-![The Monitor tab, theme Warden](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/window-warden.webp)
+![The Monitor tab with an invented fight, theme Warden](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/monitor-values-warden.webp)
 
 ## Settings and Info
 
