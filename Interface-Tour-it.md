@@ -20,6 +20,10 @@ La scheda **Monitor** è piccola, per stare sopra il gioco:
 
 ![La scheda Monitor con uno scontro inventato, tema Warden](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/monitor-values-warden.webp)
 
+In combattimento una striscia sopra l'elenco mostra [[avvisi e consigli|Alerts-and-Coach-it]]:
+
+![La striscia di un DPS, tema Nebula](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/coach-dps-nebula.webp)
+
 ## Impostazioni e Info
 
 La scheda **Impostazioni** è più grande e ha due pagine, scelte con le pillole in cima: [[Impostazioni|Settings-it]] e

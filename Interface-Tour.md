@@ -20,6 +20,10 @@ The **Monitor** tab is small, to sit over the game:
 
 ![The Monitor tab with an invented fight, theme Warden](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/monitor-values-warden.webp)
 
+In a fight a strip above the list shows [[alerts and advice|Alerts-and-Coach]]:
+
+![The strip of a damage dealer, theme Nebula](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/coach-dps-nebula.webp)
+
 ## Settings and Info
 
 The **Settings** tab is larger and has two pages, chosen with the pills at its top: [[Settings|Settings]] and
