@@ -16,6 +16,7 @@
 - [[Commands|Commands]]
 - [[Settings|Settings]]
 - [[About and credits|About]]
+- [[Translating|Translating]]
 - [[Privacy and Data|Privacy-and-Data]]
 - [[Reporting Bugs and Feedback|Reporting-Bugs-and-Feedback]]
 
@@ -33,5 +34,6 @@
 - [[Comandi|Commands-it]]
 - [[Impostazioni|Settings-it]]
 - [[Informazioni e crediti|About-it]]
+- [[Tradurre|Translating-it]]
 - [[Privacy e dati|Privacy-and-Data-it]]
 - [[Segnalare bug e dare feedback|Reporting-Bugs-and-Feedback-it]]
