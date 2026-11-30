@@ -28,6 +28,13 @@ In combattimento una striscia sopra l'elenco mostra [[avvisi e consigli|Alerts-a
 
 ![La striscia di un DPS, tema Nebula](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/coach-dps-nebula.webp)
 
+Dalla `v1.1.0` (non ancora nella versione attuale) la finestra può lasciare spazio al gioco da sola
+([[Zero-clutter|Threat-Monitor-it#zero-clutter]]): in combattimento le schede, l'intestazione dell'elenco e il piede si
+fanno da parte, e il **pulsante con l'occhio** nella barra del titolo riporta tutto. Le scelte sono nella
+[[card Vista in combattimento|Settings-it#vista-in-combattimento]] delle Impostazioni:
+
+![La card Vista in combattimento, tema Nebula: la parte alta e la pagina scorsa in basso](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/settings-combat-view-nebula.webp)
+
 ## Report, replay e analytics solo con i clic
 
 Non serve alcun comando:
