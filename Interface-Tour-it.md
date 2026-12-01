@@ -24,6 +24,12 @@ basso a destra, **Ultimo scontro** apre il report dell'ultimo scontro.
 
 ![La scheda Monitor con uno scontro inventato, tema Warden](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/monitor-values-warden.webp)
 
+Il **pulsante Mob** nella barra del titolo (nuovo, per la prossima versione) apre il [[Dungeon Focus|Dungeon-Focus-it]]:
+nella stessa finestra o, con la *Finestra dei mob* accesa, in una [seconda finestra](Dungeon-Focus-it#una-finestra-tutta-loro)
+al suo fianco.
+
+![La finestra del Monitor e la finestra dei mob affiancate](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/focus-window-warden.webp)
+
 In combattimento una striscia sopra l'elenco mostra [[avvisi e consigli|Alerts-and-Coach-it]]:
 
 ![La striscia di un DPS, tema Nebula](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/coach-dps-nebula.webp)
