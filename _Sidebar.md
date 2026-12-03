@@ -11,6 +11,7 @@
 - [[Combat Reports|Combat-Reports]]
 - [[Threat Replay|Threat-Replay]]
 - [[Threat Analytics|Threat-Analytics]]
+- [[Plateswarden|Plateswarden]]
 
 **Reference**
 - [[Commands|Commands]]
@@ -32,6 +33,7 @@
 - [[Report dei combattimenti|Combat-Reports-it]]
 - [[Replay della threat|Threat-Replay-it]]
 - [[Analytics della threat|Threat-Analytics-it]]
+- [[Plateswarden|Plateswarden-it]]
 - [[Comandi|Commands-it]]
 - [[Impostazioni|Settings-it]]
 - [[Informazioni e crediti|About-it]]
