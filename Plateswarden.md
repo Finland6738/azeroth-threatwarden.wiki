@@ -2,9 +2,15 @@
 
 # Plateswarden
 
-*Italiano: [[Plateswarden|Plateswarden-it]]*
+> **Not verified in the game yet.** Nothing of Plateswarden has been tried in the game.
 
-> **On from `v0.15.0`.** Nothing of it has been tried in the game yet.
+## At a glance
+
+| What you see | What it means | What to do |
+|---|---|---|
+| a badge with your threat on each enemy plate | your threat on that mob, with its state | ease off on the mobs in Warning or Danger |
+| a short advice above the name | the Coach's advice for that mob: *Ease off*, *Interrupt*… | follow it on that mob |
+| a call icon on a plate | a non-tank took that mob from the tank; everyone with the addon sees the same icon | call it by the icon's name |
 
 **Plateswarden** draws Azeroth Threatwarden's own **enemy nameplates** in place of the game's. Friendly units, your own
 plate and enemy players keep the game's plates.
@@ -15,7 +21,7 @@ plate and enemy players keep the game's plates.
 
 | Part | What you see |
 |---|---|
-| Health bar | red for a hostile enemy, yellow for a neutral one, grey for one that already belongs to others; the colours follow the palette of [[Settings|Settings]] |
+| Health bar | red for a hostile enemy, yellow for a neutral one, grey for one that already belongs to others; the colours follow the palette of [Settings](https://github.com/Finland6738/azeroth-threatwarden/wiki/Settings) |
 | Name and level | the level is `??` for an enemy far above you |
 | Classification icon | dragon: raid boss; skull: world or dungeon boss; star: elite; eye: rare; crown: rare elite |
 | Raid marker | as the game gives it |
@@ -29,8 +35,6 @@ game's own bars without being read.
 ![The unknown forms of a plate](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/plates-unknown-nebula.webp)
 
 ## Your threat on the plates
-
-> **From `v0.15.0`.** Not verified in the game.
 
 In combat each plate shows your threat on that mob: at the left the state badge of the threat list, at the right who
 holds the mob, the percentage or the tank's margin and the change. An unknown shows `?` and a short reason.
@@ -67,8 +71,6 @@ would tell you for that mob, with its rules for your role:
 ![A damage dealer's pull (left) and a tank's (right): each mob in Warning or Danger with its own advice; a Safe mob has none](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/plates-advice-nebula.webp)
 
 ## Call icons
-
-> **New in `v0.18.0`.** Not verified in the game.
 
 When someone who is **not a tank** takes a mob from the tank, its plate shows a **call icon** above everything else, so
 the group can name the mob in voice chat: *kill the Flame*. The same icon stands before the mob's name in the

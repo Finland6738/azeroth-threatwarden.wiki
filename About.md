@@ -2,8 +2,6 @@
 
 # About and credits
 
-*Italiano: [[Informazioni e crediti|About-it]]*
-
 ![Azeroth Threatwarden logo](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/logo-source.webp)
 
 **Azeroth Threatwarden** is a threat monitor, alerts, coaching and combat analysis addon for World of Warcraft:
@@ -27,7 +25,7 @@ notices.
 
 ![The Info page, theme Warden: the logo, the credits, the links](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/about-warden.webp)
 
-![The Info page in Italian, theme Aurora, with the light NEBULA logo](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/about-aurora-it.webp)
+![The Info page, theme Aurora, with the light NEBULA logo](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/about-aurora.webp)
 
 *Design previews, not screenshots: drawn from the addon's own layout and texts, because the addon has not been run in the game yet ([all previews](https://github.com/Finland6738/azeroth-threatwarden/blob/main/docs/specs/mockups/previews/README.md)).*
 
