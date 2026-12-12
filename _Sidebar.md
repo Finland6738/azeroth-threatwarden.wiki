@@ -15,6 +15,7 @@
 - [[Combat Reports|Combat-Reports]]
 - [[Threat Replay|Threat-Replay]]
 - [[Threat Analytics|Threat-Analytics]]
+- [[Vigilwarden|Vigilwarden]] (not released yet)
 
 **Reference**
 - [[Commands|Commands]]
