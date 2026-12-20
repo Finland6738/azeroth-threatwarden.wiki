@@ -36,8 +36,9 @@ game's own bars without being read.
 
 ## Your threat on the plates
 
-In combat each plate shows your threat on that mob: at the left the state badge of the threat list, at the right who
-holds the mob, the percentage or the tank's margin and the change. An unknown shows `?` and a short reason.
+In combat each plate shows your threat on that mob: at the left the state badge of the threat list (a small round pill,
+12 points high, clear of the classification disc, which stays over every bar), at the right who holds the mob, the
+percentage or the tank's margin and the change. An unknown shows `?` and a short reason.
 
 ![Your threat on each plate](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/plates-threat-nebula.webp)
 
@@ -46,7 +47,7 @@ Two options of the [[Settings|Settings#plateswarden]] card change how it looks, 
 - **Colour health by threat risk**: in combat, the health bar and the classification icon of a plate with a badge take
   the badge's colour. Off, and without a badge, the bar keeps its usual colour: a hostile enemy stays red. A mob that
   belongs to others stays grey.
-- **Compact badge**: the badge's icon alone, without the word, for large pulls.
+- **Compact badge**: the badge's icon alone, without the word, in a small circle, for large pulls.
 
 ![Left: health coloured by threat risk; right: the compact badge](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-threatwarden/images/plates-threat-options-nebula.webp)
 
